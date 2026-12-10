@@ -27,6 +27,7 @@
 - [use-asset](https://github.com/pmndrs/use-asset)
 - [component-material](https://github.com/pmndrs/component-material)
 - [gltfjsx](https://github.com/pmndrs/gltfjsx)
+- [Mint Free 3D Models](https://mint.gg/free-3d-models) — 9,000+ free CC0 GLB models
 
 ## React tools
 
